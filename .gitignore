@@ -1,0 +1,7 @@
+node_modules
+.env
+dist
+built
+.out
+.next
+coverage
